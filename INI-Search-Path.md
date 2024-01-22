@@ -1,5 +1,3 @@
-## INI SEARCH PATH
-
 ### NORMAL
 ```
 {InstallDir}\ComicRack.ini
