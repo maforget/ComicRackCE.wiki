@@ -34,6 +34,7 @@
 * PrivateServerPort: "-psp" 
 * OwnRemoteConnect: "-orc" 
 * AllowCopyListFolders: "-aclf" (Default: False)
+* UseLocalSettings: "-local" (Default: False)
 
 ### TextureManagerSettings
 
