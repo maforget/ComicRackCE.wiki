@@ -6,3 +6,6 @@ This is probably because of a feature called Proposed Value. The program will de
 ```
 <ruleset name="Proposed Value" rulesetmode="AND">  <rule field="EnableProposed" modifier="Is" value="True" />  <action field="EnableProposed" modifier="SetValue" value="False" /></ruleset>
 ```
+---
+
+[Here is a user script](https://gist.githubusercontent.com/maforget/928a558ee37a2fdb850c79db670dcea1/raw/3061ca26a2746edee4b160eae915024806df6a21/Proposed%2520Values.py) to for a smart list that will help you check if fiels have Proposed Value enable.
