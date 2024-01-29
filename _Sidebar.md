@@ -6,6 +6,6 @@
   * [Proposed Value (I can't change the Series, it keeps coming back)](https://github.com/maforget/ComicRackCE/wiki/I-can't-change-the-Series,-it-keeps-coming-back)
   * [I can't change any of the metadata. All the box are greyed out.](https://github.com/maforget/ComicRackCE/wiki/I-can't-change-any-of-the-metadata.-All-the-box-are-greyed-out.)
 * [References](https://github.com/maforget/ComicRackCE/wiki/References)
-  * [Is the Filename correct - Smart List](https://github.com/maforget/ComicRackCE/wiki/File-Name-Smart-List)
+  * [Is the Filename correct - Smart List](https://github.com/maforget/ComicRackCE/wiki/Is-the-Filename-correct-‐-Smart-List)
   * [Command Line Switches](https://github.com/maforget/ComicRackCE/wiki/Command-Line-Switches)
   * [INI Search Path](https://github.com/maforget/ComicRackCE/wiki/INI-Search-Path)
