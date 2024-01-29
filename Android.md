@@ -7,6 +7,7 @@
   - [My Folder isn't writable](#my-folder-isnt-writable)
   - [Setting it up on an external sd card](#setting-it-up-on-an-external-sd-card)
   - [I don't see the icon](#i-dont-see-the-icon)
+  - [I have The Android Market License check failed error message](#i-have-the-android-market-license-check-failed-error-message)
 
 ---
 
@@ -81,3 +82,19 @@ If you read the changelog and saw that it said _Fixes for Wireless Sync error wh
 * Advanced Setting: You can find the IP address of your device, by going to the Wifi settings. Then on the desktop go to the P**references => Advanced => Wireless Setup** and enter the IP address you got from there. Press the Test button and see if it found your device. That IP can change sometimes.
 * Make sure that wireless syncing is activated in the preference of the Android app.
 * You can sync with a wired, but it takes a long time for your Comics folder to be detected. That because it scans all your files to find the folder and to know which files are there. One fix is to rename the `Comics` folder to something like `_Comics`, it makes the folder come before the `Android` folder that probably contains a ton of files and speeds up detection a little bit. The wired sync is started from the desktop app, under **File => Synchronize Devices**.
+
+## I have The Android Market License check failed error message
+
+As of Oct 13th 2023, the untouched APK will return a Market License error even if you had bought it previously. Everyone will need to migrate to the cracked version.
+
+A note when migrating from the untouched to cracked, the ID seems to change and your wireless sync icon won't appear on the device, here is what to do so you don't have to redo sync.
+
+* You will need to uninstall your existing untouched version.
+   * If your comics are synced in the `Android/data/com.cyo.comicrack.viewer`  folder, uninstalling the app might remove the comics. So before you do so copy the folder to another place (or rename the `com.cyo.comicrack.viewer` folder maybe). On Android 13 and up, this folder might not be accessible from Apps, so you will need to do it via a Computer.
+* Follow the above instructions to install the cracked version, you will need to choose your Main folder again. Select your old folder. If you had your files in the Android/data folder copy them before opening the app (or rename the folder back). Close the app.
+* Go to your Main folder location and read the `comicrack.ini` file. In it there is a line that says `ID=``, copy that line and send it to your computer (email, google keep, etc.)
+* On the computer, go to `%Appdata%\cYo\ComicRack Community Edition\` and open the `Config.xml` in notepad (or better Notepad++). Make sure that CR is closed, because if not any changes will not be kept.
+* In the config file search for `<DeviceSyncSettings` it should go directly to the line of your device. If more than 1, just search again until you find your device next to `Name=`.
+* On that line there should be a `Key=`, replace the text between the quotation marks (""), by the ID you copied from the device previously. Save and close.
+
+You should now be able to sync like earlier and keep all your books & settings.
