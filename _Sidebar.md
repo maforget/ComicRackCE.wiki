@@ -1,7 +1,7 @@
 * [Home](https://github.com/maforget/ComicRackCE/wiki)
 * [Android](https://github.com/maforget/ComicRackCE/wiki/Android)
 * [References](https://github.com/maforget/ComicRackCE/wiki/References)
-  * [File Name Smart List](https://github.com/maforget/ComicRackCE/wiki/File-Name-Smart-List)
+  * [Is the Filename correct - Smart List](https://github.com/maforget/ComicRackCE/wiki/File-Name-Smart-List)
   * [Command Line Switches](https://github.com/maforget/ComicRackCE/wiki/Command-Line-Switches)
   * [INI Search Path](https://github.com/maforget/ComicRackCE/wiki/INI-Search-Path)
   * [High DPI Settings Comparaison](https://github.com/maforget/ComicRackCE/wiki/High-DPI-Settings-Comparaison)
