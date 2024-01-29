@@ -82,7 +82,7 @@ If you read the changelog and saw that it said _Fixes for Wireless Sync error wh
 * Advanced Setting: You can find the IP address of your device, by going to the Wifi settings. Then on the desktop go to the **Preferences => Advanced => Wireless Setup** and enter the IP address you got from there. Press the Test button and see if it found your device. That IP can change sometimes.
 * Make sure that wireless syncing is activated in the preference of the Android app.
 * Redo the Device setup from the [Setting up wireless syncing](#setting-up-wireless-syncing) section.
-* You can sync with a wired, but it takes a long time for your Comics folder to be detected. That because it scans all your files to find the folder and to know which files are there. One fix is to rename the `Comics` folder to something like `_Comics`, it makes the folder come before the `Android` folder that probably contains a ton of files and speeds up detection a little bit. The wired sync is started from the desktop app, under **File => Synchronize Devices**.
+* You can sync wired, but it takes a long time for your Comics folder to be detected. That because it scans all your files to find the folder and to know which files are there. One fix is to rename the `Comics` folder to something like `_Comics`, it makes the folder come before the `Android` folder that probably contains a ton of files and speeds up detection a little bit. The wired sync is started from the desktop app, under **File => Synchronize Devices**.
 
 ## I have The Android Market License check failed error message
 
