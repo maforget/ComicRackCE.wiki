@@ -13,3 +13,7 @@
   * [Command Line Switches](https://github.com/maforget/ComicRackCE/wiki/Command-Line-Switches)
   * [INI Search Path](https://github.com/maforget/ComicRackCE/wiki/INI-Search-Path)
 
+**Plugin Development**
+  * [Creating a Plugin](https://github.com/maforget/ComicRackCE/wiki/Creating-a-Plugin)
+  * [Valid Hooks](https://github.com/maforget/ComicRackCE/wiki/Valid-Hooks)
+
