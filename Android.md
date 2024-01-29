@@ -1,7 +1,12 @@
-* [Installation / Setting it up](#installation--setting-it-up)
-* [HELP](#help)
-  * [My Folder isn't writable](#my-folder-isnt-writable)
-  * [Setting it up on an External SD Card](setting-it-up-on-an-external-sd-card)
+- [Installation / Setting it up](#installation--setting-it-up)
+    - [Installation for up to Android 13](#installation-for-up-to-android-13)
+    - [Installation for Android 14](#installation-for-android-14)
+  - [First Run](#first-run)
+  - [Setting up wireless syncing](#setting-up-wireless-syncing)
+- [HELP](#help)
+  - [My Folder isn't writable](#my-folder-isnt-writable)
+  - [Setting it up on an external sd card](#setting-it-up-on-an-external-sd-card)
+  - [I don't see the icon](#i-dont-see-the-icon)
 
 As of today the only way to use the Android Client is to sideload the cracked version [here](https://github.com/maforget/ComicRackKeygen/releases/download/1.0/ComicRack.1.80.Cracked.apk). You can either download the version from your android client directly or from your computer and transfer it via an USB cable. 
 
