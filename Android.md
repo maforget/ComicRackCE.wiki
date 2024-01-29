@@ -8,6 +8,8 @@
   - [Setting it up on an external sd card](#setting-it-up-on-an-external-sd-card)
   - [I don't see the icon](#i-dont-see-the-icon)
 
+---
+
 As of today the only way to use the Android Client is to sideload the cracked version [here](https://github.com/maforget/ComicRackKeygen/releases/download/1.0/ComicRack.1.80.Cracked.apk). You can either download the version from your android client directly or from your computer and transfer it via an USB cable. 
 
 # Installation / Setting it up
