@@ -8,4 +8,4 @@ If you can't change the Series, and it keeps coming back, this is probably becau
 ```
 ---
 
-[Here is a user script](https://gist.githubusercontent.com/maforget/928a558ee37a2fdb850c79db670dcea1/raw/3061ca26a2746edee4b160eae915024806df6a21/Proposed%2520Values.py) to for a smart list that will help you check if fiels have Proposed Value enable.
+[Here is a user script](https://gist.githubusercontent.com/maforget/928a558ee37a2fdb850c79db670dcea1/raw/3061ca26a2746edee4b160eae915024806df6a21/Proposed%2520Values.py) to for a smart list that will help you check if fields have Proposed Value enable.
