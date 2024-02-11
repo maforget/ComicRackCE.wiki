@@ -11,6 +11,6 @@ By default ComicRack will save your data inside it's database. By doing the foll
 ---
 #### Why not do that?
 
-The program also saves the metadata inside an alternate NTFS stream for safe keeping. You can check if it exists by typing `dir /R` in a command prompt (`gi * -Stream *` in powershell). You should see 2 entries of your file, one ending with `<filename>:ComicRackInfo:$DATA`. This is your alternative stream. You can read it by typing notepad `<filename>:ComicRackInfo`. It will open the ComicInfo inside notepad.
+The program also saves the metadata inside an alternate NTFS stream for safe keeping. You can check if it exists by typing `dir /R` in a command prompt (`gi * -Stream *` in powershell). You should see 2 entries of your file, one ending with `<filename>:ComicRackInfo:$DATA`. This is your alternative stream. You can read it by typing `notepad <filename>:ComicRackInfo`. It will open the ComicInfo inside notepad.
 
 This is important to know if you are using a NAS like Unraid. Because the file system of the NAS doesn't understand alternative stream it will corrupt your files. In that case, you can either disable the writing book info or activate a compatibility setting like _**Enable macOS interoperability**_.
