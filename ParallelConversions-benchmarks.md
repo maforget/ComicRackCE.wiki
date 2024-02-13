@@ -1,4 +1,4 @@
-Test done with a i7 10700K (8 Cores, 16 Threads). The Max Parallel Conversions only affects the conversion part, so if you just convert from CBR => CBZ, there will not really be a speed up. 
+Test done with a i7 10700K (8 Cores, 16 Threads). The Max Parallel Conversions only affects the conversion part, so if you just convert from CBR => CBZ, there will not really be a speed up. There needs to be a change like the file type.
 
 The default value of `ParallelConversions` in the `ComicRack.ini` is 32. It is now capped at the Number of Cores available (previously it was 8). So if you leave the setting intact, you will have the number of conversion be the number of cores (with a max of 32). If you have more than 32 cores available, then you will need to edit the `ComicRack.ini` to change that value to what you want to use. 
 
