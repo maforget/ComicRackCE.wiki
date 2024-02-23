@@ -2,7 +2,7 @@ First I highly suggest you read the Organizer guide. A link is found in the Help
 
 #### Why do that?
 
-By default ComicRack will save your data inside it's database. By doing the following, a file named `ComicInfo.xml` will be created inside each archive with its metadata. So if you move your file or your database craps out _most_ of the metadata will be safe with the actual comic file.
+By default ComicRack will save your data inside its database. By doing the following, a file named `ComicInfo.xml` will be created inside each archive with its metadata. So if you move your file or your database craps out _most_ of the metadata will be safe with the actual comic file.
 
 * First enable the following option **Preferences => Advanced => Allow writing of Book info into file**.
 * Then your files **NEED** to be a CBZ (Not just renamed, but an actual ZIP file). You can convert them via **Right-Click => Export Books => Convert to CBZ**.
