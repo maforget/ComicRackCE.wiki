@@ -1,14 +1,14 @@
 ### ExtendedSettings
 
 
-Command|Switch|Default
-:---|:---|:---
+Command|Switch|Default|Values
+:---|:---|:---|:---
 RegisterFormats|-rf|
 Restart|-restart|False
 WaitPid|-waitpid|0
 DisableAutoTuneSystem|-dats|False
 DisableFoldersView|-dfv|False
-QueryCacheMode|-qcm|InstantUpdate
+QueryCacheMode|-qcm|InstantUpdate|`Disabled`, `InstantUpdate` or `DelayedUpdate`
 DoNotLoadQueryCaches|-dnlqc|False
 DisableBackgroundQueryCacheUpdate|-dbqcu|True
 SystemToolBars|-stb|False
