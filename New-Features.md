@@ -1,4 +1,4 @@
-## Virtual Tags
+## [Virtual Tags](https://github.com/maforget/ComicRackCE/wiki/Virtual-Tags)
 You can now create new fields by combining existing ones using the functionality of the Caption setting found in `ComicRack.ini`. These virtual tags can be used for sorting, grouping, stacking, and as smart lists.
 
 * Example: Use `[{SeriesGroup} - ][{Series}]` to sort/group by Series Group if it exists; otherwise, it will sort by Series.
