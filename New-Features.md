@@ -30,7 +30,6 @@ The default PDF engine is now Google's PDFium, allowing you to read complex PDFs
 * Tags are now saved in the `ComicInfo.xml`.
 * The Published field didn't use Windows regional settings, so `Published (Regional)` was added.
 * Added the `-local` command line switch, to have the program load in portable mode.
-* Added French articles (Le, La, Les, L') to `IgnoredArticles`.
 * New Smart List fields (will reset your database if used in an older version):
     * `Is Missing`, `Web` & also all the Virtual Tags.
 
