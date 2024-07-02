@@ -1,6 +1,7 @@
 * [Home](https://github.com/maforget/ComicRackCE/wiki)
 * [Android](https://github.com/maforget/ComicRackCE/wiki/Android)
-* [Virtual Tags](https://github.com/maforget/ComicRackCE/wiki/Virtual-Tags)
+* [New Features](https://github.com/maforget/ComicRackCE/wiki/New-Features)
+  * [Virtual Tags](https://github.com/maforget/ComicRackCE/wiki/Virtual-Tags)
 * [Frequently Asked Question](https://github.com/maforget/ComicRackCE/wiki/Frequently-Asked-Question)
   * [Writing metadata in the book file](https://github.com/maforget/ComicRackCE/wiki/Writing-the-metadata-inside-the-Comic-book-file)
   * [High DPI Settings Comparaison](https://github.com/maforget/ComicRackCE/wiki/High-DPI-Settings-Comparaison)
