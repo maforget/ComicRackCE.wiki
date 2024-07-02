@@ -2,7 +2,7 @@
 
 **Here is a guide and help section related to the [Android Client](https://github.com/maforget/ComicRackCE/wiki/Android).**
 
-**New Features with Community Edition:**
+**[New Features](https://github.com/maforget/ComicRackCE/wiki/New-Features) with Community Edition:**
 * [Virtual Tags](https://github.com/maforget/ComicRackCE/wiki/Virtual-Tags)
 
 **Check the [Frequently Asked Question](https://github.com/maforget/ComicRackCE/wiki/Frequently-Asked-Question).**
