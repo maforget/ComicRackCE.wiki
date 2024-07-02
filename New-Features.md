@@ -18,7 +18,7 @@ In the pages view, selecting two pages allows you to merge them via the context 
 * Reversing this is easy by using Refresh on a page (the second page will need to be changed from `Deleted` to `Story`).
 
 ## New PDF Engine
-The default PDF engine is now Google's PDFium, allowing you to read complex PDFs without Ghostscript (to use Ghostscript, you must explicitly enable it even if it’s installed).
+The default PDF engine is now Google's PDFium, allowing you to read complex PDFs without Ghostscript (to use it, you must explicitly enable it even if it’s installed).
 
 **Settings (in `ComicRack.ini`) to customize your usage:**
 * The `PdfEngineToUse` setting replaces `DisableGhostscript`. Valid options are `Pdfium`, `Native` (previous default), & `Ghostscript`.
