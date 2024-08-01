@@ -6,19 +6,22 @@ To format numbers refer to [this page](https://learn.microsoft.com/en-us/dotnet/
 
 ### Known Problem:
 - The reason I stated to **backup** before hand, is that if the new columns & smart lists are saved inside your Database & Settings file. If for example you create a smart list containing one of the new Virtual TAG and decide to go back to the OG version, an older release or simply a version without this feature **it will reset your database**. If you ever want to go back you don't have any smart lists that contains the Virtual Tags.
-- Noticed some slowdowns when a value that makes the TAG doesn't exists.
+- Noticed some slowdowns when a the resulting value is empty.
 
 ### To DO:
 - Still no function, like substring, regex, etc.
-- Have an option so that the caption can be set from a Virtual Tag from the software, instead of going the `ComicRack.ini` route. 
+- Have an option so that the caption can be set from a Virtual Tag from the software, instead of going the `ComicRack.ini` route. (You can kind of do it by changing the field under the thumbnails from Caption to your Virtual Tag.
 
-### Syntax:
+### Syntax (spaces added for clarity):
 ```
 So the syntax is:
 [ prefix { fieldName } suffix ]
 
 For numbering:
 [ prefix { fieldName:numberFormat } suffix ]
+
+While using a custom field, just double up the curly brackets:
+[ prefix {{ fieldName }} suffix ]
 ```
 
 Here are some examples from the `ComicRack.ini` file:
