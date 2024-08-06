@@ -97,7 +97,7 @@ There is no UI to use these currently, you must refer to the documentation below
 
     $day<string dateInText>
 
-**Month**: This will parse your text as a date and output the month(padded by 0).
+**Month**: This will parse your text as a date and output the month (padded by 0).
 
     $month<string dateInText>
 
