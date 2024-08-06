@@ -133,33 +133,33 @@ These are C# code that is evaluated by a library called [Dynamic Expresso](http:
 ## Examples
 These aren't meant to be super useful. Just examples of the syntax and possibility.
 
-Series (Year). Just using Added Time for demonstration purpose only.
-```
-[$if<$not<"{Tags}".Contains("Manga")>,{Series} ($year<{AddedTime}>), {Series}>]
-```
+> **Series (Year).** Just using Added Time for demonstration purpose only.
+> ```
+> [$if<$not<"{Tags}".Contains("Manga")>,{Series} ($year<{AddedTime}>), {Series}>]
+> ```
 
-Selecting the 1st word from a Series, using expressions
-```
-[$expr<"{Series}".Split(' ').FirstOrDefault()>]
-```
+> **Selecting the 1st word from a Series, using expressions.**
+> ```
+> [$expr<"{Series}".Split(' ').FirstOrDefault()>]
+> ```
 
-Selecting the 1st word from a Series, using substring. Both output the same thing, this one is just more complex.
-```
-[$substring<{Series},0, $expr<"{Series}".Split(' ').FirstOrDefault()?.Length>>]
-```
+> **Selecting the 1st word from a Series, using substring.** Both output the same thing, this one is just more complex.
+> ```
+> [$substring<{Series},0, $expr<"{Series}".Split(' ').FirstOrDefault()?.Length>>]
+> ```
 
-Escaping special characters. We need to escape `\` the `>` so it doesn't believe it is the end of the function. The `\` is removed when being evaluated as C#, so it will be evaluated to `10 > 1`.
-```
-[$if<$not<10 \> 1>,10 is bigger than 1, 10 isn't bigger than 1>]
-```
+> **Escaping special characters.** We need to escape `\` the `>` so it doesn't believe it is the end of the function. The `\` is removed when being evaluated as C#, so it will be evaluated to `10 > 1`.
+> ```
+> [$if<$not<10 \> 1>,10 is bigger than 1, 10 isn't bigger than 1>]
+> ```
 
-Remove parentheses. replacing them with nothing.
-```
-[$regexreplace<{Series},\\(.+\\),>]
-```
+> **Remove parentheses.** Replacing them with nothing.
+> ```
+> [$regexreplace<{Series},\\(.+\\),>]
+> ```
 
-Replace all the text by what is in the capture group 1. Only works when parenthesis are present, since the regex will not match in that condition it returns the original input text.
-```
-[$regexreplace<{Series},.+(\\(.+\\)),\$1>]
-```
+> **Replace all the text by what is in the capture group 1.** Only works when parenthesis are present, since the regex will not match in that condition it returns the original input text.
+> ```
+> [$regexreplace<{Series},.+(\\(.+\\)),\$1>]
+> ```
 
