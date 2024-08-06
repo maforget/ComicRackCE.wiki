@@ -1,3 +1,7 @@
+## Support for new image & archive formats
+* Added support for HEIC/HEIF & AVIF images. JpegXL support coming soon.
+* Support for RAR5 file archives. This as been the default for WinRAR for some time, and the old format isn't even available anymore in v7+ of WinRAR.
+
 ## [Virtual Tags](https://github.com/maforget/ComicRackCE/wiki/Virtual-Tags)
 You can now create new fields by combining existing ones using the functionality of the Caption setting found in `ComicRack.ini`. These virtual tags can be used for sorting, grouping, stacking, and as smart lists.
 
