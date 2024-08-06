@@ -3,7 +3,7 @@ You can now create new fields by combining existing ones using the functionality
 
 * Example: Use `[{SeriesGroup} - ][{Series}]` to sort/group by Series Group if it exists; otherwise, it will sort by Series.
 * Set a Virtual Tag and change the List Layouts to this new tag to modify the text below the thumbnail.
-* Upcoming versions will add functions to manipulate fields, such as extracting substrings, replacing text, using regex, and conditional statements.
+* Functions to manipulate fields, such as extracting substring, replacing text, using regex, and conditional statements.
 
 ## Open With
 ComicRack can now open some files in external programs. For instance, set 7-Zip to view archives or configure your favorite reader to override ComicRack's internal viewer, using it instead when double-clicking. (the internal viewer can still be accessed via the context menu).
