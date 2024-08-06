@@ -13,27 +13,32 @@ To format numbers refer to [this page](https://learn.microsoft.com/en-us/dotnet/
 - Have an option so that the caption can be set from a Virtual Tag from the software, instead of going the `ComicRack.ini` route. (You can kind of do it by changing the field under the thumbnails from Caption to your Virtual Tag.
 
 ### Syntax (spaces added for clarity):
-```
-So the syntax is:
-[ prefix { fieldName } suffix ]
 
-For numbering:
-[ prefix { fieldName:numberFormat } suffix ]
+> **So the syntax is:**
+> ```
+> [ prefix { fieldName } suffix ]
+> ```
 
-While using a custom field, just double up the curly brackets:
-[ prefix {{ fieldName }} suffix ]
-```
+> **For numbering:**
+> ```
+> [ prefix { fieldName:numberFormat } suffix ]
+> ```
+
+> **While using a custom field, just double up the curly brackets:**
+> ```
+> [ prefix {{ fieldName }} suffix ]
+> ```
 
 Here are some examples from the `ComicRack.ini` file:
 
 **Format of eComic captions**
-`[{format} ][{series}][ - {title}][ {volume}][ #{number}][ ({year}[/{month}])]`
+* `[{format} ][{series}][ - {title}][ {volume}][ #{number}][ ({year}[/{month}])]`
 
 **Same as above but with numbering format**
-`[{format} ][{series}][ - {title}][ V{volumeonly:00000}][ #{numberonly:000} [of {count}]][ ({year}[/{month}])]`
+* `[{format} ][{series}][ - {title}][ V{volumeonly:00000}][ #{numberonly:000} [of {count}]][ ({year}[/{month}])]`
 
 **Export File Naming**
-`[{format} ][{series}][ {volume}][ #{number}][ ({year}[/{month}])]`
+* `[{format} ][{series}][ {volume}][ #{number}][ ({year}[/{month}])]`
 
 You can embed a field inside another or even insert a reference to another Virtual Tag. **Just don't reference a tag inside itself, it will crash the program.** I did add a small protection so you can't save it or add it. 
 
