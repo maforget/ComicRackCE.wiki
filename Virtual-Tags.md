@@ -127,11 +127,11 @@ There is no UI to use these currently, you must refer to the documentation below
 ### Category: Boolean
 **If**: The first condition parameter is evaluated as a boolean C# expression. See special note about [expressions](#expression).
 
-    $if<string condition, string ifTrue, string ifFalse> => condition will be evaluated as a Boolean C# expression.
+    $if<string condition, string ifTrue, string ifFalse>
 
 **Not**: This will evaluate the text as a boolean C# expression and return the inverse. See special note about [expressions](#expression).
 
-    $not<string value> => outputs the inverse of the input boolean value
+    $not<string value>
 
 ## Expression
 These are C# code that is evaluated by a library called [Dynamic Expresso](http://dynamic-expresso.azurewebsites.net). Test it online with [this link](http://dynamic-expresso.azurewebsites.net). 
