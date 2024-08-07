@@ -1,3 +1,15 @@
+- [Basic](#basic)
+    - [TO DO:](#to-do)
+    - [Syntax (spaces added for clarity):](#syntax-spaces-added-for-clarity)
+- [Advanced (using functions)](#advanced-using-functions)
+  - [Functions](#functions)
+    - [Category: Text](#category-text)
+    - [Category: Math](#category-math)
+    - [Category: Date](#category-date)
+    - [Category: Boolean](#category-boolean)
+  - [Expression](#expression)
+  - [Examples](#examples)
+
 # Basic
 
 Set it up in the Preferences => Library (at the bottom). There are 10 available Virtual Tags. They can be used as sorting, grouping, stacking and Smart Lists. It uses the same feature that sets the caption in the `ComicRack.ini`. 
@@ -59,8 +71,9 @@ There is no UI to use these currently, you must refer to the documentation below
 > * Special characters needs to be escaped with the `\`. Usually, `$`, `<`, `>` but also `{`, `}`, `[`, `]`, `\`.
 > * All parameters are required.
 
+## Functions
 
-## Category: Text
+### Category: Text
 > [!TIP]
 > You will need to escape `\` the regex escape character `\` if used in a regex pattern.
 > When Regex Replace doesn't match anything it will return the input text.
@@ -93,7 +106,7 @@ There is no UI to use these currently, you must refer to the documentation below
     $expr<string value> => Runs a C# expression
 
 
-## Category: Date
+### Category: Date
 **Date Format**: This will parse your text as a date and apply formatting using the C# [standard](https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings) or [custom](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) format. Leave the format field empty if no formatting is required.
 
     $date<string dateInText, string format>
@@ -111,7 +124,7 @@ There is no UI to use these currently, you must refer to the documentation below
     $year<string dateInText>
 
 
-## Category: Boolean
+### Category: Boolean
 **If**: The first condition parameter is evaluated as a boolean C# expression. See special note about [expressions](#expression).
 
     $if<string condition, string ifTrue, string ifFalse> => condition will be evaluated as a Boolean C# expression.
