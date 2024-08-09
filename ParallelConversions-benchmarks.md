@@ -37,10 +37,11 @@ BOOK | # Pages | Starting Size | Resulting Size | Full = Convert + Saving (ms)
 #3 | 1080 | 1.24GB | 1.24GB | 10330 = 4482 + 5848
 
 ---
+> [!NOTE] There was a bug that when converting an already WEBP file and keeping the format, it would output a jpeg file ()with an webp extension). This has since been fixed, so this part of the benchmark might not be exact.
 
-I wanted to test with the same file size output, than the first conversion to WEBP, to confirm that the Saving part was lower because of lower file size. So I just reconverted the resulting files. Strangely doing a conversion with Preserve format of a webp, will double the size. 
+I wanted to test with the same file size output, than the first conversion to WEBP, to confirm that the Saving part was lower because of lower file size. So I just reconverted the resulting files. ~~Strangely doing a conversion with Preserve format of a webp, will double the size.~~
 
-## Converting resulting WEBP to CBZ (Resulting Size is double)
+## Converting resulting WEBP to CBZ ~~(Resulting Size is double)~~
 ### 16 ParallelConversions (15% CPU Usage)
 BOOK | # Pages | Starting Size | Resulting Size | Full = Convert + Saving (ms)
 ---|---|---|---|---
@@ -56,6 +57,7 @@ BOOK | # Pages | Starting Size | Resulting Size | Full = Convert + Saving (ms)
 #3 | 1080 | 411MB | 751MB | 99422 = 96719 + 2702
 
 ---
+> [!NOTE] Because of the above mentioned bug, this would result in a JPEG to JPEG conversion instead.
 
 Redoing a conversion from the bigger file, will be very quick and the file size remains the same.
 
