@@ -10,8 +10,9 @@
   - [I have The Android Market License check failed error message](#i-have-the-android-market-license-check-failed-error-message)
 
 ---
+**Link to the APK [here](https://github.com/maforget/ComicRackKeygen/releases/download/1.0/ComicRack.1.80.Cracked.apk)**
 
-As of today the only way to use the Android Client is to sideload the cracked version [here](https://github.com/maforget/ComicRackKeygen/releases/download/1.0/ComicRack.1.80.Cracked.apk). You can either download the version from your android client directly or from your computer and transfer it via an USB cable. It still works on Android 14 devices.
+As of today the only way to use the Android Client is to sideload the cracked version. You can either download the version from your android client directly or from your computer and transfer it via an USB cable. It still works on Android 14 devices.
 
 # Installation / Setting it up
 
