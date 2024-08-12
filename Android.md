@@ -44,7 +44,7 @@ With Android 14 you simply can't simply install the APK, because it is too old. 
 You will need to do this before going further.
 
 ## Setting up wireless syncing
-Do this while connected to the same Wireless network. You must have selected a writable folder correctly before doing this step. It will not work if you didn't. If you have problems connecting or seeing the icon, check the Help section below.
+Do this while connected to the same Wireless network. You must have selected a writable folder correctly before doing this step. It will not work if you didn't. If you have problems connecting or seeing the icon, check the Help section below. The cracked APK will **NOT** work if you are using the Original ComicRack.
 
 * While the app is open and your device unlocked, go to the ComicRack Community Edition on your computer. **Edit => Devices**.
 * Press `Pair with Device...` a Select device should open with your device name and a serial number.
