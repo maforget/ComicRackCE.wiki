@@ -38,6 +38,7 @@ PrivateServerPort|-psp|
 OwnRemoteConnect|-orc| 
 AllowCopyListFolders|-aclf|False
 UseLocalSettings|-local|False
+StartHidden|-hidden|False
 
 ### TextureManagerSettings
 
