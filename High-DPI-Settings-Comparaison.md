@@ -1,5 +1,8 @@
 ComicRack Community Edition is High DPI aware and should work out of the box. But it is not monitor aware, so if you have more than 1 monitor with different DPI, it wouldn't know. Also if you use Custom Scaling it wouldn't work. With or without any problem the **_System (Enhanced)_** is probably the best setting.
 
+To change these settings, right-click on the ComicRack executable or shortcut -> Properties -> Compatibility -> Change high dpi settings -> 
+(at the bottom) enable Override high DPI scaling behavior and change the setting in the drop-down below it.
+
 <img width="800" alt="ComicRack CE 150% (No DPI Comptability Settings)" src="https://github.com/maforget/ComicRackCE/assets/11904426/9ffd30a5-b6d6-4428-ab2b-3ccc715e035e">
 <p><b>ComicRack CE 150% - Not DPI Aware (Custom Build, to show what happens, when it doesn't work)</b></p>
 
