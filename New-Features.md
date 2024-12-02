@@ -36,6 +36,8 @@ The default PDF engine is now Google's PDFium, allowing you to read complex PDFs
 * Added the `-local` command line switch, to have the program load in portable mode.
 * New Smart List fields (will reset your database if used in an older version):
     * `Is Missing`, `Web` & also all the Virtual Tags.
+* Contains Any & Contains All can now be separated by comma (,) & semicolon (;).
+* Support for reading the [MetronInfo.xml](https://github.com/Metron-Project/metroninfo) metadata file, if it's the only one that exists.
 
 All changes can be found [here.](https://raw.githubusercontent.com/maforget/ComicRackCE/master/ComicRack/Changes.txt)
 
