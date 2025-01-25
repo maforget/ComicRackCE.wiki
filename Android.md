@@ -25,7 +25,7 @@ As of today the only way to use the Android Client is to sideload the cracked ve
 With Android 14 you simply can't simply install the APK, because it is too old. You will need to install via ADB. ADB is a dev program by Google, you can download the [SDK Platforms Tools](https://developer.android.com/tools/releases/platform-tools).
 
 * After downloading the above link go to the directory you downloaded to and Extract the folder (Right-click on the file Extract All... on Windows 11).
-* For use with Debian/Ubuntu it should be enough to open a terminal and run `sudo apt install adb`. There is no need to unpack the ADB package.
+    * For use with Debian/Ubuntu it should be enough to open a terminal and run `sudo apt install adb`. There is no need to unpack the ADB package.
 * Go into the `platform-tools` directory that was created. You should see a couple of files including a file named `adb.exe`.
 * Copy or download the crack APK into that folder also.
 * Now on your phone you will need to enable Developer settings, this is usually done by pressing 7 times on the build number in your system or About Phone section. Google it for your make and model how to do it. On the Google Pixel it is under About Phone at the bottom. You may be asked to enter your password to enable it.
@@ -35,7 +35,7 @@ With Android 14 you simply can't simply install the APK, because it is too old. 
 * In the command window enter `adb devices` and press enter. You should under list of devices attached a series of string with _unauthorized_. On your phone you will have a popup asking to **Allow USB debugging with a RSA key fingerprint**. Press Allow. 
 * In the command window enter `adb devices` again. If all went ok, you should have a _device_ next to the string of number instead of _unauthorized_. If you don't have that don't go further and try again.
 * Again in the command window type this `adb install --bypass-low-target-sdk-block ComicRack.1.80.Cracked.apk` and Enter. You should have a Success message after a couple of seconds. The app is now installed on your phone.
-* For use with Debian/Ubuntu, again use the terminal and run `adb install --bypass-low-target-sdk-block /path/to/apk/ComicRack.1.80.Cracked.apk` from anywhere. You may need sudo rights, depending on your setup.
+    * For use with Debian/Ubuntu, again use the terminal and run `adb install --bypass-low-target-sdk-block /path/to/apk/ComicRack.1.80.Cracked.apk` from anywhere. You may need sudo rights, depending on your setup.
 * You can now disable USB debugging if you want.
 
 ## First Run
