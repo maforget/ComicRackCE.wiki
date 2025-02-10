@@ -15,3 +15,5 @@ By default ComicRack will save your data inside its database. By doing the follo
 The program also saves the metadata inside an alternate NTFS stream for safe keeping. You can check if it exists by typing `dir /R` in a command prompt (`gi * -Stream *` in powershell). You should see 2 entries of your file, one ending with `<filename>:ComicRackInfo:$DATA`. This is your alternative stream. You can read it by typing `notepad <filename>:ComicRackInfo`. It will open the ComicInfo inside notepad.
 
 This is important to know if you are using a NAS like Unraid. Because most Linux file systems used by NAS-es don't understand NTFS alternative streams it will corrupt your files. In that case, you can either disable the writing book info or activate a compatibility setting like _**Enable macOS interoperability**_.
+
+The NTFS Stream is not created by simply exporting a file, but when it is updated automatically or manually. You can now disable reading/writing it with a `DisableNTFS` option in ComicRack.ini (or `-ntfs` command line switch). Useful for NAS systems that don’t support it.
