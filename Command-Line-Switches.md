@@ -50,3 +50,9 @@ MaxTextureTileSizeArbitrary|-hwmttsa|16192
 MaxTextureTileSizeSquare|-hwmttss|512
 MinTextureTileSize|-hwmtts|16
 TextureManagerOptions|-hwo|Default
+
+### EngineConfiguration
+
+Command|Switch|Default
+:---|:---|:---
+DisableNTFS|-ntfs|False
