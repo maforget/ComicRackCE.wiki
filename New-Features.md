@@ -38,6 +38,7 @@ The default PDF engine is now Google's PDFium, allowing you to read complex PDFs
     * `Is Missing`, `Web` & also all the Virtual Tags.
 * Contains Any & Contains All can now be separated by comma (,) & semicolon (;).
 * Support for reading the [MetronInfo.xml](https://github.com/Metron-Project/metroninfo) metadata file, if it's the only one that exists.
+* Force a refresh of the metadata from embedded `ComicInfo.xml` (or `MetronInfo.xml`). Open the context menu, then hold CTRL and select Refresh. Metadata remains if no XML is embedded but may be removed if fields are empty.
 
-All changes can be found [here.](https://raw.githubusercontent.com/maforget/ComicRackCE/master/ComicRack/Changes.txt)
+Complete Changelog [here.](https://raw.githubusercontent.com/maforget/ComicRackCE/refs/heads/master/ComicRack/Output/Changes.txt)
 
