@@ -33,6 +33,7 @@ The default PDF engine is now Google's PDFium, allowing you to read complex PDFs
 * Support for .CBR & .RAR in RAR5 format.
 * Tags are now saved in the `ComicInfo.xml`.
 * The Published field didn't use Windows regional settings, so `Published (Regional)` was added.
+* Added the Translator Tag as per the [anansi-project/comicinfo](https://github.com/anansi-project/comicinfo).
 * Added the `-local` command line switch, to have the program load in portable mode.
 * New Smart List fields (will reset your database if used in an older version):
     * `Is Missing`, `Web` & also all the Virtual Tags.
