@@ -181,3 +181,60 @@ These aren't meant to be super useful. Just examples of the syntax and possibili
 > [$regexreplace<{Series},.+(\\(.+\\)),\$1>]
 > ```
 
+
+***
+
+
+## Actually useful usage examples (copied from [this post](https://www.reddit.com/r/comicrackusers/comments/1h7yid8/comment/m0r68cr))
+
+> The Main way I am using them is grouping by `SeriesGroup - Series`, so seemingly different series are grouped together. Useful when looking at a whole Library. This could be done via pressing Ctrl while grouping, but the issue with that is that when a field is empty it, that empty field would return Unspecified (so Unspecified - Series, not very useful). This way if a field like SeriesGroup is empty it just doesn't show it.
+> ```
+> [{SeriesGroup} - ][{Series}]
+> ```
+
+> Another way is grouping using `Series - Format`. I usually prefer TPB, but when applicable I will get individual chapters to finish the series while the TPB aren't available. So I would have the TPB on top and the Chapters below. Again Ctrl would result in an empty field returning Unspecified, this way the empty format are on top).
+>
+> When the main series has no Format:
+> ```
+> [{Series}][ - {Format}]
+> ```
+
+> More complex when the Format is also TPB, It keeps the Format but removes it when it is Trade Paper Back:
+> ```
+> [{Series}][ - $if<"{Format}"=="Trade Paper Back",,{Format}>]
+> ```
+
+> Another use might be to just use another name for a field, So you could refer to Web as ID for example. This could also be done by adding the data to a custom field:
+> ```
+> [{Web}]
+> ```
+
+> But, contrary to custom field, Virtual Tags are available in the Search Browser, so you could create a Virtual Tag that refers to a custom field and use it in the Search Browser:
+> ```
+> [{{comicvine_volume}}]
+> ```
+
+> Someone wanted to show the Format only for certain format. [https://www.reddit.com/r/comicrackusers/comments/1fz9zx3/comment/lr076c2/](https://www.reddit.com/r/comicrackusers/comments/1fz9zx3/comment/lr076c2/)
+> ```
+> [$if<"{Format}"=="Annual" ||  "{Format}"=="Special",[{format} ][{series}][ {volume}][ #{number}][ - {title}][ ({year}[/{month}[/{day}]])],[{series}][ {volume}][ #{number}][ - {title}][ ({year}[/{month}[/{day}]])]>]
+> ```
+
+> Someone wanted to have either the a Custom field called Event Year appear and if not available then show the Volume. [https://github.com/maforget/ComicRackCE/issues/93](https://github.com/maforget/ComicRackCE/issues/93)
+> ```
+> [$if<"{{Event Year}}" == "", {volumeonly}, {{Event Year}}>]
+> ```
+
+> You could format numbers to be 0 padded for example:
+> ```
+> [{Number:00}]
+> ```
+
+> You can replace the Caption (the text that appears below thumbnails) in some Layout only. Copy the `ComicCaptionFormat` from the `ComicRack.ini` and use it in the Virtual Tags (it uses the same engine), for example having a `Caption (No Format`. Remove the Format part, change the Caption field for thumbnails to your  `Caption (No Format)`, save the layout to be reusable easily. You can have a layout where the text under your thumbnails doesn't show the Format and you didn't have to change the `ComicCaptionFormat` for all thumbnails and can set it like you like.
+> ```
+> [{series}][ {volume}][ #{number}][ - {title}][ ({year}[/{month}[/{day}]])]
+> ```
+
+> Here is another way I am using them. Instead of just using `SeriesGroup - Series` I also use `Series Group OR Series` as a group. Since I also use group headers if you have multiple Series in a Series group it can clutter it. So it this now groups by series group if they exists but series if it doesn't. In addition you could also stack by `Series` with the Volume (by using Ctrl to stack by multiples or create another vtag).
+> ```
+> [$if<"{SeriesGroup}"=="",{Series},{SeriesGroup}>]
+> ```
