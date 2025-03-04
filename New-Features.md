@@ -35,11 +35,17 @@ The default PDF engine is now Google's PDFium, allowing you to read complex PDFs
 * The Published field didn't use Windows regional settings, so `Published (Regional)` was added.
 * Added the Translator Tag as per the [anansi-project/comicinfo](https://github.com/anansi-project/comicinfo).
 * Added the `-local` command line switch, to have the program load in portable mode.
+* Added the -hidden command line switch, to load the program always to the system tray and without splash screen, regardless of settings. Useful to have it start with Windows.
 * New Smart List fields (will reset your database if used in an older version):
     * `Is Missing`, `Web` & also all the Virtual Tags.
 * Contains Any & Contains All can now be separated by comma (,) & semicolon (;).
+* You can use the Back & Forward mouse button to navigate the lists history.
 * Support for reading the [MetronInfo.xml](https://github.com/Metron-Project/metroninfo) metadata file, if it's the only one that exists.
+* Backing up the database using SQL will now include the books stored in SQL. You can easily edit & restore to SQL or switch to using only XML.
 * Force a refresh of the metadata from embedded `ComicInfo.xml` (or `MetronInfo.xml`). Open the context menu, then hold CTRL and select Refresh. Metadata remains if no XML is embedded but may be removed if fields are empty.
+* There is now a `DisableNTFS` (in `ComicRack.ini`) to disable the embedding of `ComicInfo.xml` in an NTFS alternate stream, that isn't always compatible with other filesystems. (or "-ntfs" command line switch)
+* The Preference dialog is now resizable and is remembered by the Workspace system.
+* You can now add icons for any fields. Just create an icon package with the name of the field (internal property) starting with an underscore `_`.
 
 Complete Changelog [here.](https://raw.githubusercontent.com/maforget/ComicRackCE/refs/heads/master/ComicRack/Output/Changes.txt)
 
