@@ -9,7 +9,7 @@
 ```
 {InstallDir}\ComicRack.ini
 %ProgramData%\cYo\ComicRack Community Edition\ComicRack.ini
-{InstallDir}\Data\Configurations\Debug\ComicRack.ini
+{InstallDir}\Data\Configurations\{Config}\ComicRack.ini
 ```
 
 ### LOCAL (-local)
@@ -23,7 +23,7 @@
 ```
 {InstallDir}\ComicRack.ini
 %ProgramData%\cYo\ComicRack Community Edition\ComicRack.ini
-%APPDATA%\cYo\ComicRack Community Edition\Configurations\Debug\ComicRack.ini
+%APPDATA%\cYo\ComicRack Community Edition\Configurations\{Config}\ComicRack.ini
 ```
 
 ### LOCAL (From INI) #1
@@ -51,5 +51,5 @@
 ```
 {InstallDir}\ComicRack.ini
 %ProgramData%\cYo\ComicRack Community Edition\ComicRack.ini
-{InstallDir}\Data\Configurations\Debug\ComicRack.ini
+{InstallDir}\Data\Configurations\{Config}\ComicRack.ini
 ```
