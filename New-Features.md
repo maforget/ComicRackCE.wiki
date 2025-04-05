@@ -1,5 +1,5 @@
 ## Support for new image & archive formats
-* Added support for HEIC/HEIF & AVIF images. JpegXL support coming soon.
+* Added support for HEIC/HEIF & AVIF images. Read support for Jpeg2000 file (It is a bit slow, so I would use it to convert to another format). 
 * Support for RAR5 file archives. This as been the default for WinRAR for some time, and the old format isn't even available anymore in v7+ of WinRAR.
 
 ## [Virtual Tags](https://github.com/maforget/ComicRackCE/wiki/Virtual-Tags)
