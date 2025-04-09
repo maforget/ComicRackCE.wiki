@@ -8,6 +8,8 @@ There seems to be also other Interface like [IBrowser](https://github.com/maforg
 
 There is also the [ComicBook](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Engine/ComicBook.cs) & [ComicInfo](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Engine/ComicInfo.cs) class that contains more Properties than what is in the wiki and the samples, that you can use on a book object directly.
 
+You can call use the `ScriptPath` variable to call the path where the script is located.
+
 As for actually developing & debugging the scripts, your best bet is to use the [command line switches](https://github.com/maforget/ComicRackCE/wiki/Command-Line-Switches) `-ssc` & `-dso` to have a script output and just print your debug info.
 
 All the available Hooks are under [Valid Hooks](https://github.com/maforget/ComicRackCE/wiki/Valid-Hooks), for more than what the Wiki lists.
