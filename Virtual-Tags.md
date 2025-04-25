@@ -105,6 +105,14 @@ There is no UI to use these currently, you must refer to the documentation below
 
     $expr<string value> => Runs a C# expression
 
+**Int**: This will parse your text as an integer. Will return -1 if not an integer.
+
+    $int<string intInText> - return type is a Int32
+
+**Double**: This will parse your text as a double. Will return -1.0 if not a double.
+
+    $double<string doubleInText> - return type is a Double
+
 
 ### Category: Date
 **Date Format**: This will parse your text as a date and apply formatting using the C# [standard](https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings) or [custom](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) format. Leave the format field empty if no formatting is required.
@@ -237,4 +245,9 @@ These aren't meant to be super useful. Just examples of the syntax and possibili
 > Here is another way I am using them. Instead of just using `SeriesGroup - Series` I also use `Series Group OR Series` as a group. Since I also use group headers if you have multiple Series in a Series group it can clutter it. So it this now groups by series group if they exists but series if it doesn't. In addition you could also stack by `Series` with the Volume (by using Ctrl to stack by multiples or create another vtag).
 > ```
 > [$if<"{SeriesGroup}"=="",{Series},{SeriesGroup}>]
+> ```
+
+> Extracts the first letter and also output 0 - 9, when it's a number. You can also reference other Virtual Tags, in this case VirtualTag02. 
+> ```
+> [$if<$int<$substring<{VirtualTag02},0,1>> == -1,$substring<{VirtualTag02},0,1>,0 - 9>]
 > ```
