@@ -7,6 +7,8 @@
 * To force a metadata refresh from embedded `ComicInfo.xml` (or `MetronInfo.xml`), open the context menu, hold CTRL, and select Refresh. Metadata remains if no XML is embedded but may be removed if fields are empty.
 * The `DisableNTFS` option in ComicRack.ini (or the `-ntfs` command-line switch) disables reading/writing ComicInfo in the NTFS alternate stream, useful for NAS systems that don’t support it. See [Writing the metadata inside the Comic book file](https://github.com/maforget/ComicRackCE/wiki/Writing-the-metadata-inside-the-Comic-book-file#why-not-do-that)
 * When using an SQL database, the backup function now includes all books normally saved in it, allowing conversion to an XML database or SQL database restoration.
+* When creating smart list you can refer to other fields by double-clicking in the value textbox to have a dialog letting you select other fields. They are wrapped in curly braces (**`{}`**). Example: So you could create a list that checks if certain fields are in the file path `Match [Publisher] contains "{FilePath}"`.
+* The expression smart list can be used to create complex queries or to refer to fields that are unsupported, it takes one line python code. Using it you can use the `__book` or `__bookStats` special variables to refer to a book internal code. So you can access any methods or properties that the `ComicBook` or `ComicBookSeriesStatistics` class contain. For example checking if a custom value is in the file path (`__book.GetCustomValue('comicvine_volume') in {FilePath}`). Or you could refer to a Virtual Tag by using `__book.VirtualTag01` as an example.
 
 ## Portable Mode
 
