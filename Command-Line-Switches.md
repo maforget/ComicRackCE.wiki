@@ -1,8 +1,8 @@
 ### ExtendedSettings
 
 
-Command|Switch|Default|Values
-:---|:---|:---|:---
+Command|Switch|Default|Values|Notes
+:---|:---|:---|:---|:---
 RegisterFormats|-rf|
 Restart|-restart|False
 WaitPid|-waitpid|0
@@ -24,7 +24,7 @@ Language|-l|
 DatabasePath|-db| 
 CachePath|-cp| 
 LimitMemory|-lm| 
-ConsolidateDatabase|-cdb| 
+ConsolidateDatabase|-cdb|||Seems unused
 ImportList|-il| 
 InstallPlugin|-ip| 
 Workspace|-ws| 
@@ -35,10 +35,11 @@ DisableMipMapping|-hwdmm|
 DisableBroadcast|-dbr| 
 InternetServerPort|-isp| 
 PrivateServerPort|-psp| 
-OwnRemoteConnect|-orc| 
+OwnRemoteConnect|-orc|||Enable connecting to own remote library
 AllowCopyListFolders|-aclf|False
-UseLocalSettings|-local|False
-StartHidden|-hidden|False
+UseLocalSettings|-local|False||Portable Mode
+StartHidden|-hidden|False||Will force the splash screen & minimize to tray regardless of settings upon startup
+LegacyStackSorting|-lss|False|
 
 ### TextureManagerSettings
 
