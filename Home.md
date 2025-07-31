@@ -4,6 +4,7 @@
 
 **[New Features](https://github.com/maforget/ComicRackCE/wiki/New-Features) with Community Edition:**
 * [Virtual Tags](https://github.com/maforget/ComicRackCE/wiki/Virtual-Tags)
+* [Changes to stack sorting](https://github.com/maforget/ComicRackCE/wiki/Change-to-stack-sorting)
 
 **Check the [Frequently Asked Question](https://github.com/maforget/ComicRackCE/wiki/Frequently-Asked-Question).**
   * [Tips](https://github.com/maforget/ComicRackCE/wiki/Frequently-Asked-Question#tips)
