@@ -45,7 +45,7 @@ The default PDF engine is now Google's PDFium, allowing you to read complex PDFs
 * Force a refresh of the metadata from embedded `ComicInfo.xml` (or `MetronInfo.xml`). Open the context menu, then hold CTRL and select Refresh. Metadata remains if no XML is embedded but may be removed if fields are empty.
 * There is now a `DisableNTFS` (in `ComicRack.ini`) to disable the embedding of `ComicInfo.xml` in an NTFS alternate stream, that isn't always compatible with other filesystems. (or "-ntfs" command line switch)
 * The Preference dialog is now resizable and is remembered by the Workspace system.
-* You can now add icons for any fields. Just create an icon package with the name of the field (internal property) starting with an underscore `_`.
+* You can now add icons for any fields. Just create an icon package with the name of the field (internal property) starting with an underscore `_`. So you could have icons for writers by creating a zip package called `_Writer` just like the Publishers icons. 
 * Changed how the first item of a stack is determined to take into consideration the sorting inside the stack. See [Changes to stack sorting](https://github.com/maforget/ComicRackCE/wiki/Change-to-stack-sorting).
 
 Complete Changelog [here.](https://raw.githubusercontent.com/maforget/ComicRackCE/refs/heads/master/ComicRack/Output/Changes.txt)
