@@ -99,6 +99,9 @@ There is no UI to use these currently, you must refer to the documentation below
 
     $Substring<string text, int startIndex, int length>
 
+**Escape**: Escapes special characters in a string when writing a C# [expressions](#expression). Since you can't use a verbatim literal string (prefixing a string with `@`), this function will escape the string for special characters. This doesn't replace the requirement to escape special character `$`, `<`, `>`, like mentioned above. Text written in the Caption box still needs to be escaped, this function is used when a C# string needs to be escape, like when referring to a field in an expression. **Ex:** To get the length of the File Path `[$expr<"$escape<{FilePath}>".Length>]`
+
+    $escape<String Text>
 
 ### Category: Math
 **Expression**: This will run a C# expression and output it's result as a string. It can be code, math, etc. See special note about [expressions](#expression).
@@ -177,6 +180,11 @@ These aren't meant to be super useful. Just examples of the syntax and possibili
 > **Escaping special characters.** We need to escape `\` the `>` so it doesn't believe it is the end of the function. The `\` is removed when being evaluated as C#, so it will be evaluated to `10 > 1`.
 > ```
 > [$if<$not<10 \> 1>,10 is bigger than 1, 10 isn't bigger than 1>]
+> ```
+
+> **Using the escape function.** Returns the length of the file path (to check for long file path that could be problematic). Because of the backslash `\` in the File Path the [expressions](#expression) can't handle it.
+> ```
+> [$expr<"$escape<{FilePath}>".Length>]
 > ```
 
 > **Remove parentheses.** Replacing them with nothing.
