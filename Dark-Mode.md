@@ -4,7 +4,7 @@
     - [ComicRack.ini](#comicrackini)
     - [Editing the Shortcut](#editing-the-shortcut)
 - [Plugin support](#plugin-support)
-- [Screenshot](#screenshots)
+- [Screenshots](#screenshots)
 
 ---
 
@@ -70,12 +70,12 @@ Theming is done via different way including calls to Windows API, hooking up pai
 
 <img alt="Thumbnail View" src="https://github.com/user-attachments/assets/fd72a3ff-133c-42ad-beb5-b3259df42a86" />
 <img alt="Tiles View" src="https://github.com/user-attachments/assets/0cef4c9a-5f26-45d8-88cb-eaaffc9f5f3c" />
+<img alt="Info Panel" src="https://github.com/user-attachments/assets/f4770f80-0dad-4615-8235-b1a51ef55937" />
 <img alt="Stacks" src="https://github.com/user-attachments/assets/f5a93ca6-1bc4-4c4c-9c17-561b0ef82dac" />
 <img alt="Detail View" src="https://github.com/user-attachments/assets/d819f6ec-e54b-42ca-a3a6-ce926f123019" />
-<img alt="Info Panel" src="https://github.com/user-attachments/assets/f4770f80-0dad-4615-8235-b1a51ef55937" />
 <img alt="Pages" src="https://github.com/user-attachments/assets/157aa801-6d6e-4367-b53c-081426d69819" />
 <img alt="Reader" src="https://github.com/user-attachments/assets/877f3b38-858e-4724-90f3-920982c80f40" />
-<img alt="Info Dialog" src="https://github.com/user-attachments/assets/0a20174c-0928-41ca-87fd-6badf5fca188" />
+<img alt="Info Dialog" width="902" height="848" src="https://github.com/user-attachments/assets/0a20174c-0928-41ca-87fd-6badf5fca188" />
 <img alt="Plugin Support - Amazon" src="https://github.com/user-attachments/assets/1d1f934a-96a7-4665-85bf-ae09b545b2bd" />
 <img alt="Plugin Support - Bedetheque" src="https://github.com/user-attachments/assets/2651284a-76e6-4299-900c-de7378273ff1" />
 
