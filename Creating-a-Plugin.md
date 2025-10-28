@@ -15,9 +15,9 @@ There is also the [ComicBook](https://github.com/maforget/ComicRackCE/blob/maste
 
 You can call use the `ScriptPath` variable to call the path where the script is located.
 
-As for actually developing & debugging the scripts, your best bet is to use the [command line switches](https://github.com/maforget/ComicRackCE/wiki/Command-Line-Switches) `-ssc` & `-dso` to have a script output and just print your debug info.
+As for actually developing & debugging the scripts, your best bet is to use the [command line switches](../wiki/Command-Line-Switches) `-ssc` & `-dso` to have a script output and just print your debug info.
 
-All the available Hooks are under [Valid Hooks](https://github.com/maforget/ComicRackCE/wiki/Valid-Hooks), for more than what the Wiki lists.
+All the available Hooks are under [Valid Hooks](../wiki/Valid-Hooks), for more than what the Wiki lists.
 
 If you want to use an IDE to debug there is a [page in the wiki](https://web.archive.org/web/20170601163502/http://comicrack.cyolito.com/dokuwiki/doku.php?id=developer:debugging) that tells how. Since IronPython is depreciated (Python 2 also), you will need older software Visual Studio 2017 & 2019 still support IronPython, I personally use 2017 since it seems to work better. Even then I have problems with some script that used to be able to debug easily, but now take an excruciating long time between each steps. It also seem that you have to run the script once before attaching it for the debugging to work correctly.
 
