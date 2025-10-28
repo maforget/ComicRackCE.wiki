@@ -28,7 +28,9 @@ See usages about the `ComicRack.ini` file and how to persist the changes between
 ### Editing the Shortcut
 
 Locate the ComicRack Community Edition shortcut and right-click → Properties. At the end of the shortcut add `-dark` and click  Ok/Apply.
+
 <img width="346" height="146" alt="Shortcut Properties" src="https://github.com/user-attachments/assets/a73af0ec-4a08-458a-8097-dff8f46f1472" />
+</br>
 
 > [!WARNING]
 Updating the program will probably replace the shortcut created on your desktop, so if you want a permanent solution you should go with the above option.
