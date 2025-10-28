@@ -1,8 +1,11 @@
+## Dark Mode
+* See [Dark Mode wiki page](../Dark-Mode) for details
+
 ## Support for new image & archive formats
 * Added support for HEIC/HEIF & AVIF images. Read support for Jpeg2000 file (It is a bit slow, so I would use it to convert to another format). 
 * Support for RAR5 file archives. This as been the default for WinRAR for some time, and the old format isn't even available anymore in v7+ of WinRAR.
 
-## [Virtual Tags](https://github.com/maforget/ComicRackCE/wiki/Virtual-Tags)
+## [Virtual Tags](../Virtual-Tags)
 You can now create new fields by combining existing ones using the functionality of the Caption setting found in `ComicRack.ini`. These virtual tags can be used for sorting, grouping, stacking, and as smart lists.
 
 * Example: Use `[{SeriesGroup} - ][{Series}]` to sort/group by Series Group if it exists; otherwise, it will sort by Series.
@@ -46,7 +49,7 @@ The default PDF engine is now Google's PDFium, allowing you to read complex PDFs
 * There is now a `DisableNTFS` (in `ComicRack.ini`) to disable the embedding of `ComicInfo.xml` in an NTFS alternate stream, that isn't always compatible with other filesystems. (or "-ntfs" command line switch)
 * The Preference dialog is now resizable and is remembered by the Workspace system.
 * You can now add icons for any fields. Just create an icon package with the name of the field (internal property) starting with an underscore `_`. So you could have icons for writers by creating a zip package called `_Writer` just like the Publishers icons. 
-* Changed how the first item of a stack is determined to take into consideration the sorting inside the stack. See [Changes to stack sorting](https://github.com/maforget/ComicRackCE/wiki/Change-to-stack-sorting).
+* Changed how the first item of a stack is determined to take into consideration the sorting inside the stack. See [Changes to stack sorting](../Change-to-stack-sorting).
 
 Complete Changelog [here.](https://raw.githubusercontent.com/maforget/ComicRackCE/refs/heads/master/ComicRack/Output/Changes.txt)
 
