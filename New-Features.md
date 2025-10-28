@@ -47,9 +47,14 @@ The default PDF engine is now Google's PDFium, allowing you to read complex PDFs
 * Backing up the database using SQL will now include the books stored in SQL. You can easily edit & restore to SQL or switch to using only XML.
 * Force a refresh of the metadata from embedded `ComicInfo.xml` (or `MetronInfo.xml`). Open the context menu, then hold CTRL and select Refresh. Metadata remains if no XML is embedded but may be removed if fields are empty.
 * There is now a `DisableNTFS` (in `ComicRack.ini`) to disable the embedding of `ComicInfo.xml` in an NTFS alternate stream, that isn't always compatible with other filesystems. (or "-ntfs" command line switch)
-* The Preference dialog is now resizable and is remembered by the Workspace system.
+* The Preference & Info dialog is now resizable and is remembered by the Workspace system.
 * You can now add icons for any fields. Just create an icon package with the name of the field (internal property) starting with an underscore `_`. So you could have icons for writers by creating a zip package called `_Writer` just like the Publishers icons. 
 * Changed how the first item of a stack is determined to take into consideration the sorting inside the stack. See [Changes to stack sorting](../wiki/Change-to-stack-sorting).
+* Added feature to generate thumbnails for all covers. Under File => Generate Cover Thumbnails.
+* You can now export a folder and it will export all the lists inside it as regular reading lists.
+* Exporting a smart list as a reading list (single entries) will now keep the sort order of the smart list.
+* Added an option in Preferences to disable opening files via drag-and-drop.
+* Added a new `List Order` sorting option for Devices, this will use the list current Sort order. (careful with your `Config.xml` using this setting is not backward compatible)
 
 Complete Changelog [here.](https://raw.githubusercontent.com/maforget/ComicRackCE/refs/heads/master/ComicRack/Output/Changes.txt)
 
