@@ -37,7 +37,7 @@ Updating the program will probably replace the shortcut created on your desktop,
 
 ## Plugin support
 
-Plugins have support for theming. To apply them all you need to do is call `ComicRack.Theme.ApplyTheme(control)` passing either the control to be themed or the form itself in place of the control parameter. You can ensure that theming is supporting by checking that the ComicRack version is at least 0.9.182. You can refer to built-in scripts for an example: `Autonumber.py`, `NewComics.py` & `SearchAndReplace.py`.
+Plugins have support for theming. To apply them all you need to do is call `ComicRack.Theme.ApplyTheme(control)` passing either the control to be themed or the form itself in place of the control parameter. You can ensure that theming is supported by checking that the ComicRack version is at least 0.9.182. You can refer to built-in scripts for an example: `Autonumber.py`, `NewComics.py` & `SearchAndReplace.py`.
 
 **Example:**
 ```python
