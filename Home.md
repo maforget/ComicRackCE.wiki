@@ -1,6 +1,6 @@
 ## Welcome to the ComicRackCE wiki!
 
-**Here is a guide and help section related to the [Android Client](../Android).**
+**Here is a guide and help section related to the [Android Client](../wiki/Android).**
 
 **[New Features](../wiki/New-Features) with Community Edition:**
 * [Dark Mode](../wiki/Dark-Mode)
