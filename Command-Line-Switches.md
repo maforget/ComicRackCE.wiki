@@ -41,7 +41,7 @@ UseLocalSettings|-local|`False`||Portable Mode
 StartHidden|-hidden|`False`||Will force the splash screen & minimize to tray regardless of settings upon startup
 LegacyStackSorting|-lss|`False`|
 UseDarkMode|-dark|`False`||Enables Dark Mode, just forces `Theme=Dark`
-Theme|-theme|`Default`|`Default`, `Dark`|Hidden same as `UseDarkMode`
+Theme|-theme|`Default`|`Default`, `Dark`|Hidden, same as `UseDarkMode`
 
 ### TextureManagerSettings
 
