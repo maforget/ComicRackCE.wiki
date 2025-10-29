@@ -78,4 +78,6 @@ Theming is done via different way including calls to Windows API, hooking up pai
 <img alt="Info Dialog" width="902" height="848" src="https://github.com/user-attachments/assets/0a20174c-0928-41ca-87fd-6badf5fca188" />
 <img alt="Plugin Support - Amazon" src="https://github.com/user-attachments/assets/1d1f934a-96a7-4665-85bf-ae09b545b2bd" />
 <img alt="Plugin Support - Bedetheque" src="https://github.com/user-attachments/assets/2651284a-76e6-4299-900c-de7378273ff1" />
+<img alt="Plugin Support - Library Organizer" src="https://github.com/user-attachments/assets/91f54c09-2fc8-47c2-8396-e20db0153242" />
+
 
