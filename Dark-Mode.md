@@ -12,6 +12,9 @@
 
 There are currently 2 way to enable dark mode. In the future it may be added to the Preferences.
 
+> [!CAUTION]
+Do not use both methods, because the second method will invalidate the first. Setting are set from the `ComicRack.ini` first and upon parsing the command line switches it just inverses the value so turning it back off.
+
 ### ComicRack.ini
 
 Edit the `ComicRack.ini` file and locate the following line:
