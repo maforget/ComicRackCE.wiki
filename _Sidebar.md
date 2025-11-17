@@ -3,6 +3,7 @@
 * [New Features](../wiki/New-Features)
   * [Dark Mode](../wiki/Dark-Mode)
   * [Virtual Tags](../wiki/Virtual-Tags)
+  * [Backup Manager](../wiki/Backup-Manager)
   * [Changes to stack sorting](../wiki/Change-to-stack-sorting)
 * [Frequently Asked Question](../wiki/Frequently-Asked-Question)
   * [Writing metadata in the book file](../wiki/Writing-the-metadata-inside-the-Comic-book-file)
