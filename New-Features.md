@@ -1,5 +1,5 @@
-## Dark Mode
-* See [Dark Mode wiki page](../wiki/Dark-Mode) for details
+## [Dark Mode](../wiki/Dark-Mode)
+* See [Dark Mode wiki page](../wiki/Backup-Manager) for details
 
 ## Support for new image & archive formats
 * Added support for HEIC/HEIF & AVIF images. Read support for Jpeg2000 file (It is a bit slow, so I would use it to convert to another format). 
@@ -11,6 +11,9 @@ You can now create new fields by combining existing ones using the functionality
 * Example: Use `[{SeriesGroup} - ][{Series}]` to sort/group by Series Group if it exists; otherwise, it will sort by Series.
 * Set a Virtual Tag and change the List Layouts to this new tag to modify the text below the thumbnail.
 * Functions to manipulate fields, such as extracting substring, replacing text, using regex, and conditional statements.
+
+## [Backup Manager](../wiki/Backup-Manager)
+* See [Backup Manager wiki page](../wiki/Backup-Manager) for details
 
 ## Open With
 ComicRack can now open some files in external programs. For instance, set 7-Zip to view archives or configure your favorite reader to override ComicRack's internal viewer, using it instead when double-clicking. (the internal viewer can still be accessed via the context menu).
