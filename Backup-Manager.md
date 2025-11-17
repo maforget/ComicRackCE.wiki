@@ -17,7 +17,7 @@ Difference between the plugin are:
 ---
 
 Go in Preferences -> Advanced -> Backup Manager. Enable either the on Startup or Exit option and some elements to save. 
-- It works with [portable mode](https://github.com/maforget/ComicRackCE/wiki/Frequently-Asked-Question#portable-mode) (`UseLocalSettings`) and Alternate Config (-ac)
+- It works with [portable mode](https://github.com/maforget/ComicRackCE/wiki/Frequently-Asked-Question#portable-mode) (`UseLocalSettings`) and [Alternate Config](..\wiki\Frequently-Asked-Question#alternate-config) (`-ac`)
 - To enable click either the Backup On Startup or Exit checkbox (or both). 
 - Default values include everything except Cache, which can get big and is not recommended that you enable.
 - The **_Include all Alternate Configs_** means that instead of only backing up only the current config, it will save all configs present in your data folder regardless of which is loaded. This is the equivalent to the old "Full" backup from the plugin.
