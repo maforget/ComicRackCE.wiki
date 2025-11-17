@@ -5,6 +5,7 @@
 **[New Features](../wiki/New-Features) with Community Edition:**
 * [Dark Mode](../wiki/Dark-Mode)
 * [Virtual Tags](../wiki/Virtual-Tags)
+* [Backup Manager](../wiki/Backup-Manager)
 * [Changes to stack sorting](../wiki/Change-to-stack-sorting)
 
 **Check the [Frequently Asked Question](../wiki/Frequently-Asked-Question).**
