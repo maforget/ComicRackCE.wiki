@@ -10,6 +10,30 @@
 * When creating smart list you can refer to other fields by double-clicking in the value textbox to have a dialog letting you select other fields. They are wrapped in curly braces (**`{}`**). Example: So you could create a list that checks if certain fields are in the file path `Match [Publisher] contains "{FilePath}"`.
 * The expression smart list can be used to create complex queries or to refer to fields that are unsupported, it takes one line python code. Using it you can use the `__book` or `__bookStats` special variables to refer to a book internal code. So you can access any methods or properties that the `ComicBook` or `ComicBookSeriesStatistics` class contain. For example checking if a custom value is in the file path (`__book.GetCustomValue('comicvine_volume') in {FilePath}`). Or you could refer to a Virtual Tag by using `__book.VirtualTag01` as an example.
 
+## Custom Images
+
+You can use custom icons for Publishers, Format or even any field in the program. Create `Resources\Icons` folders in your data folder (same folder as [ComicRack.ini](#ComicRack.ini), see below for more info). Inside the `Icons` folder you can put any number of zip file that contains images. Like Publishers.zip to add new publishers icons. You can also have multiple `Publishers.zip` as long as each file starts with `Publishers` and end with `zip` (search patterns are `Publishers*.zip`, `AgeRatings*.zip`, `Formats*.zip`, `Special*.zip`). 
+
+Each file name can be named with multiple value for a single file, by separating each value with a **`#`**. The `Publishers.zip` can also use years & months to specify different icons for various eras (for en example see the DC Comics icons in the included `Publishers.zip`). If you do use the years & month feature make sure to include a "default" icon without years for situation where there is no year.
+
+```
+DC Comics#DC.png
+DC Comics(2011-2016)#DC(2011-2016).png
+DC Comics(2016-2024_11)#DC(2016-2024_11).png
+DC Comics(2024_12)#DC(2024_12).png
+```
+It is also possible to add icons for any field and even custom fields. Your icon package must use the name of the field (internal property) starting with an underscore **`_`**. So you could have icons for writers by creating a zip package called `_Writer` having an image called `Carl Banks.png`. It could be `_Tags.zip` for Tags or `_Genre.zip` for Genre. One way to find the "internal name" is either via the Match Value dialog in the Smart List editor (double-click the value textbox) or via the Virtual Tags editor in the Preferences.
+
+Custom Fields work the same way, for a custom field called `CustomImages` So you could have a `CustomImages` custom field that is `Digital, Test` and it would match the `Digital.png` & `Test#Another Test.png` icon in `_CustomImages.zip`.
+
+## Alternate Config
+
+There is a [Command Line Switch](https://github.com/maforget/ComicRackCE/wiki/Command-Line-Switches) called `AlternateConfig`, that let's you use different configs (including database, settings, scripts, etc.) to keep your different Library separate. The recommended way to use is via editing your program shortcut and adding the command line (`-ac`) followed by a name that will refer to your config. So creating an alternate config called _Test_ would look something like this: 
+
+<img width="329" height="136" alt="Screenshot 2025-11-16 194633" src="https://github.com/user-attachments/assets/cda7e3dc-bfcc-447e-a35d-ef615e7f3fbe" /> <br/>
+
+Files are stored in a `Configurations` folder inside your data folder (be it `%appdata%\cYo\ComicRack Community Edition` or your local `Data` folder when using portable mode). Each different config has a separate folder that contains your regular files. So if you wanted to create a `ComicRack.ini` for your `Test` configuration you would need to put it into `%appdata%\cYo\ComicRack Community Edition\Configurations\Test\`. Same with Resources icon packages (see [Custom Images](#custom-images)).
+
 ## Portable Mode
 
 There are 2 ways to enable Portable Mode:
