@@ -28,3 +28,5 @@
   * [Creating a Plugin](../wiki/Creating-a-Plugin)
   * [Valid Hooks](../wiki/Valid-Hooks)
 
+**Localization**
+  * [Localization](../wiki/Localization)
