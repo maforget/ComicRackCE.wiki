@@ -2,7 +2,7 @@
 
 To create create/update languages pack you will need the [localizer.zip](https://github.com/user-attachments/files/24895122/localizer.zip) from cYo.  Download `Localizer.zip` and unpack it into a folder (not the ComicRack Community Edition folder).
 
-<img width="1214" height="796" alt="Capture d’écran 2026-01-27 165053" src="https://github.com/user-attachments/assets/3bdcdafd-2ac2-40ba-a127-b7cd6990fdc6" />
+<img src="https://github.com/user-attachments/assets/3bdcdafd-2ac2-40ba-a127-b7cd6990fdc6" />
 
 ### Creating new languages.
 
