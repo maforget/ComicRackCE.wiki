@@ -60,4 +60,4 @@ TextureManagerOptions|-hwo|`Default`
 Command|Switch|Default|Note
 :---|:---|:---|:---
 DisableNTFS|-ntfs|`False`
-JpegXLEncoderEffort||`7`|Valid value are 1-9|
+JpegXLEncoderEffort||`7`|Compression effort 1-9 (higher = better compression but slower)|
