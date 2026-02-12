@@ -42,6 +42,7 @@ StartHidden|-hidden|`False`||Will force the splash screen & minimize to tray reg
 LegacyStackSorting|-lss|`False`|
 UseDarkMode|-dark|`False`||Enables Dark Mode, just forces `Theme=Dark`
 Theme|-theme|`Default`|`Default`, `Dark`|Hidden, same as `UseDarkMode`
+DisableBackupManager|-dbm|||Disables Backup Manager, Mainly used for debugging, cannot be used in `ComicRack.ini`
 
 ### TextureManagerSettings
 
@@ -56,6 +57,7 @@ TextureManagerOptions|-hwo|`Default`
 
 ### EngineConfiguration
 
-Command|Switch|Default
-:---|:---|:---
+Command|Switch|Default|Note
+:---|:---|:---|:---
 DisableNTFS|-ntfs|`False`
+JpegXLEncoderEffort||`7`|Valid value are 1-9|
