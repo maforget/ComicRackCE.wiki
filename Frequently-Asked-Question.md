@@ -27,7 +27,7 @@ If you have new Publishers icons please contribute them in this issue [#62](http
 
 It is also possible to add icons for any field and even custom fields. Your icon package must use the name of the field (internal property) starting with an underscore **`_`**. So you could have icons for writers by creating a zip package called `_Writer` having an image called `Carl Banks.png`. It could be `_Tags.zip` for Tags or `_Genre.zip` for Genre. One way to find the "internal name" is either via the Match Value dialog in the Smart List editor (double-click the value textbox) or via the Virtual Tags editor in the Preferences.
 
-Custom Fields work the same way, for a custom field called `CustomImages` So you could have a `CustomImages` custom field that is `Digital, Test` and it would match the `Digital.png` & `Test#Another Test.png` icon in `_CustomImages.zip`.
+Custom Fields work the same way, so say as an example a custom field called `CustomImages`. That would have a value of `Digital, Test`, it would match with files named `Digital.png` & `Test#Another Test.png` included in `_CustomImages.zip`.
 
 ## Alternate Config
 
