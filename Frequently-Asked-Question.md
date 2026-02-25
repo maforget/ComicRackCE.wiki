@@ -63,6 +63,6 @@ But here we have a chicken or egg situation, since the `ComicRack.ini` isn't mod
 ## Others
 
   * [Writing metadata in the book file](https://github.com/maforget/ComicRackCE/wiki/Writing-the-metadata-inside-the-Comic-book-file)
-  * [High DPI Settings Comparaison](https://github.com/maforget/ComicRackCE/wiki/High-DPI-Settings-Comparaison)
+  * [High DPI Settings Comparaison](https://github.com/maforget/ComicRackCE/wiki/High-DPI-Settings-Comparison)
   * [Proposed Value (I can't change the Series, it keeps coming back)](https://github.com/maforget/ComicRackCE/wiki/Proposed-Value)
   * [I can't change any of the metadata. All the box are greyed out.](https://github.com/maforget/ComicRackCE/wiki/I-can't-change-any-of-the-metadata.-All-the-box-are-greyed-out.)
