@@ -1,3 +1,34 @@
+## Usage
+
+Most options can be either set via the [ComicRack.ini](../wiki/Frequently-Asked-Question#comicrackini) or added as an argument.
+
+<img width="346" height="146" src="https://github.com/user-attachments/assets/a73af0ec-4a08-458a-8097-dff8f46f1472" />
+</br>
+
+> [!CAUTION]
+Using boolean (true/false) switches like `-dark` only inverses the current value. So if you've already set a value to `true` in the `ComicRack.ini`, it will only set it back to `false`. Use the alternative usage instead in those cases.
+
+## Alternative Usage
+
+Alternatively you can use any parameter from the `ComicRack.ini` file (even those that don't appear in this list). 
+
+<img width="326" height="133" src="https://github.com/user-attachments/assets/126ddc2a-bacd-42d0-9e7d-06e0ce1dbfdd" />
+</br>
+
+Usage is `-Command:value` or `-Command=value`.
+
+**Example**
+```python
+-CbrUses=SharpCompress
+-DisableNTFS:true
+-UseDarkMode:true
+-UseLocalSettings:true
+-PdfEngineToUse=Native
+-PdfiumImageSize=1920,2540
+```
+
+---
+
 ### ExtendedSettings
 
 
