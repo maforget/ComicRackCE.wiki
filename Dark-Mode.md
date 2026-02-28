@@ -6,14 +6,13 @@
 - [Plugin support](#plugin-support)
 - [Screenshots](#screenshots)
 
----
-
 ## How to enable it?
-
 There are currently 2 way to enable dark mode. In the future it may be added to the Preferences.
 
 > [!CAUTION]
-Do not use both methods, because the second method will invalidate the first. Setting are set from the `ComicRack.ini` first and upon parsing the command line switches it just inverses the value so turning it back off.
+Only use 1 methods, using both can invalidate the first. 
+
+---
 
 ### ComicRack.ini
 
@@ -28,15 +27,28 @@ Edit the `ComicRack.ini` file and locate the following line:
 > [!TIP]
 See usages about the `ComicRack.ini` file and how to persist the changes between updates at the top of said file and in the [wiki](https://github.com/maforget/ComicRackCE/wiki/Frequently-Asked-Question#comicrackini)
 
+---
+
 ### Editing the Shortcut
 
 Locate the ComicRack Community Edition shortcut and right-click → Properties. At the end of the shortcut add `-dark` and click  Ok/Apply.
 
-<img width="346" height="146" alt="Shortcut Properties" src="https://github.com/user-attachments/assets/a73af0ec-4a08-458a-8097-dff8f46f1472" />
-</br>
+<img width="346" height="146" src="https://github.com/user-attachments/assets/a73af0ec-4a08-458a-8097-dff8f46f1472" />
+</br></br>
+
+> [!CAUTION]
+If you've also modified the `ComicRack.ini` file, using both will invalidate each other. Setting are first set from the `ComicRack.ini` first and upon parsing the command line switches it just inverses the value so turning it back off.
 
 > [!WARNING]
 Updating the program will probably replace the shortcut created on your desktop, so if you want a permanent solution you should go with the above option.
+
+#### [Alternative Usage](https://github.com/maforget/ComicRackCE/wiki/Command-Line-Switches#alternative-usage)
+
+<img width="326" height="133" src="https://github.com/user-attachments/assets/126ddc2a-bacd-42d0-9e7d-06e0ce1dbfdd" />
+</br>
+
+> [!NOTE]
+Contrary to the above CAUTION setting the shortcut this way doesn't inverse the value like using the switch.
 
 ## Plugin support
 
