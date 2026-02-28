@@ -2,7 +2,7 @@
 * See [Dark Mode wiki page](../wiki/Backup-Manager) for details
 
 ## Support for new image & archive formats
-* Added support for HEIC/HEIF & AVIF images. Read support for Jpeg2000 file (It is a bit slow, so I would use it to convert to another format). 
+* Added support for HEIC/HEIF, AVIF & JpegXL images. Read support for Jpeg2000 file (It is a bit slow, so I would use it to convert to another format). 
 * Support for RAR5 file archives. This as been the default for WinRAR for some time, and the old format isn't even available anymore in v7+ of WinRAR.
 
 ## [Virtual Tags](../wiki/Virtual-Tags)
@@ -58,6 +58,7 @@ The default PDF engine is now Google's PDFium, allowing you to read complex PDFs
 * Exporting a smart list as a reading list (single entries) will now keep the sort order of the smart list.
 * Added an option in Preferences to disable opening files via drag-and-drop.
 * Added a new `List Order` sorting option for Devices, this will use the list current Sort order. (careful with your `Config.xml` using this setting is not backward compatible)
+* Updating book info can now update multiple books at the same time.
 
 Complete Changelog [here.](https://raw.githubusercontent.com/maforget/ComicRackCE/refs/heads/master/ComicRack/Output/Changes.txt)
 
