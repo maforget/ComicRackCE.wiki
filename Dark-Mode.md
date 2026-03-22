@@ -48,7 +48,7 @@ Updating the program will probably replace the shortcut created on your desktop,
 </br>
 
 > [!NOTE]
-Contrary to the above CAUTION setting the shortcut this way doesn't inverse the value like using the switch.
+Contrary to the above CAUTION, setting the shortcut this way doesn't inverse the value like using the switch.
 
 ## Plugin support
 
