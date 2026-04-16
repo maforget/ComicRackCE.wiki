@@ -14,6 +14,9 @@ Difference between the plugin are:
 * It also backups files from the `%ProgramData%` directory (but never the ones from the startup directory).
 * The backup is done in the background so it doesn't block the UI on startup like the plugin does (unless you used the buggy v1.3) - See [#136](https://github.com/maforget/ComicRackCE/issues/136)
 
+>[!NOTE]
+> You can skip the backup by passing the `-dbm` as an argument to the program.
+
 ---
 
 Go in Preferences -> Advanced -> Backup Manager. Enable either the on Startup or Exit option and some elements to save. 
