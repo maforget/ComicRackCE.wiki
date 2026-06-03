@@ -35,6 +35,18 @@ The default PDF engine is now Google's PDFium, allowing you to read complex PDFs
 * Since `Pdfium` can read complex PDFs, it will render them to a fixed size instead of extracting images like `Native` did.
     * You can change the rendered dimensions by editing `PdfiumImageSize`.
 
+## Embedding of Library Info into files
+
+* New `ComicBook.xml` metadata file that acts as a superset of `ComicInfo.xml`, containing all the same fields plus library exclusive data such as read progress, custom values, and color adjustments.
+    - It lives alongside the `ComicInfo.xml` so it doesn`t interfere with it.
+    - `ComicInfo.xml` always takes precedence when both exist, ensuring compatibility with other applications.
+    - Added an `IgnoreEmbeddedComicBookXml` setting in `ComicRack.ini` that disables reading of `ComicBook.xml`.
+    - Added the _**Embed Library Info**_ in export settings to write `ComicBook.xml` on export.
+    - Added the _**Allow writing of Library info into files**_ option in Preferences, required for `ComicBook.xml` to be written during a file update.
+    - Added the `ComicBookIsDirty` flag to tracks changes to ComicBook exclusive fields (See detailed list [here](https://github.com/maforget/ComicRackCE/pull/261#issuecomment-4541310348)).
+    - Not all field will trigger the `ComicBookIsDirty` flag because they are either irrelevant or change too often, see above list for more info.
+    - Added a _**Modified Library Info**_ smart list that can filter on this flag (not part of the default `Files to Update` list).
+
 ## Various
 * Support for .CBR & .RAR in RAR5 format.
 * Tags are now saved in the `ComicInfo.xml`.
