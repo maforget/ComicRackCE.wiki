@@ -7,34 +7,61 @@
 - [Screenshots](#screenshots)
 
 ## How to enable it?
-There are currently 2 way to enable dark mode. In the future it may be added to the Preferences.
 
-> [!CAUTION]
-Only use 1 methods, using both can invalidate the first. 
+### Preferences dialog
+
+**Edit → Preferences... → Reader → Display**. A restart is required for settings to be applied.
+
+<img width="784" height="342" src="https://github.com/user-attachments/assets/e04e6b27-53cf-4c24-bfe2-00ad72f0e430" /></br>
+
+> [!Note]
+> As of `v0.9.186` the setting as been moved to the Preferences dialog. If you already used dark mode via the ini/command line your setting will be migrated to the new Settings. They should no longer have any affect once the migration has been done. They can still be used but will require that you also enable `OverrideTheme` (command-line "-ot").
 
 ---
 
-### ComicRack.ini
+### INI/Command Line usage
+
+There are 2 way to enable dark mode via INI/Command Line.
+
+> [!WARNING]
+> These setting are **OBSOLETE** and should only be used for testing or if you really require a theme to be set via the command line.
+
+> [!CAUTION]
+> Only use 1 methods, using both can invalidate the first. 
+> 
+> Since these settings are migrated to the new Preferences dialog drop-down they will have no effect apart from the 1st load. If you still want to use them you will need to also set `OverrideTheme` (command-line `-ot`).
+
+> [!NOTE]
+> `UseDarkMode` (`-dark`) is just a shortcut to set the theme to _**Dark**_, so if you want to force a light theme then you should use `-ot -theme Default` / `-OverrideTheme:true -Theme:Default` (can also be added to the `ComicRack.ini` file).
+
+---
+
+#### ComicRack.ini
 
 Edit the `ComicRack.ini` file and locate the following line:
 
 ```
+; [OBSOLETE] Setting moved to Preferences. Existing theme are migrated to the new setting on 1st load, so this will not have any effect after that.
 ; EXPERIMENTAL: Uncomment to run with a dark UI. This is untested, incomplete and will void your non-existent warranty. (Same as -dark)
+; If you still want to use this you will need to also enable OverrideTheme (-ot).
 ; UseDarkMode = true
+
+; Override the theme set via Preferences (same as -ot). Used mainly for testing and debugging. 
+; Required to change themes via the ini/command line (UseDarkMode/Theme). 
+; OverrideTheme = true;
 ```
- Remove the `;` in front of the `UseDarkMode` and then save the file. 
+ Remove the `;` in front of the `UseDarkMode` & `OverrideTheme` and then save the file. 
 
 > [!TIP]
 See usages about the `ComicRack.ini` file and how to persist the changes between updates at the top of said file and in the [wiki](https://github.com/maforget/ComicRackCE/wiki/Frequently-Asked-Question#comicrackini)
 
 ---
 
-### Editing the Shortcut
+#### Editing the Shortcut
 
-Locate the ComicRack Community Edition shortcut and right-click → Properties. At the end of the shortcut add `-dark` and click  Ok/Apply.
+Locate the ComicRack Community Edition shortcut and right-click → Properties. At the end of the shortcut add `-ot -dark` and click  Ok/Apply.
 
-<img width="346" height="146" src="https://github.com/user-attachments/assets/a73af0ec-4a08-458a-8097-dff8f46f1472" />
-</br></br>
+<img width="345" height="135" src="https://github.com/user-attachments/assets/677b5518-6a93-4c82-815e-240f21920afa" /></br>
 
 > [!CAUTION]
 If you've also modified the `ComicRack.ini` file, using both will invalidate each other. Setting are first set from the `ComicRack.ini` first and upon parsing the command line switches it just inverses the value so turning it back off.
@@ -44,8 +71,8 @@ Updating the program will probably replace the shortcut created on your desktop,
 
 #### [Alternative Usage](https://github.com/maforget/ComicRackCE/wiki/Command-Line-Switches#alternative-usage)
 
-<img width="326" height="133" src="https://github.com/user-attachments/assets/126ddc2a-bacd-42d0-9e7d-06e0ce1dbfdd" />
-</br>
+<img width="337" height="146" src="https://github.com/user-attachments/assets/2e32cc1d-188c-4cd6-a02f-104124c8d984" />
+<img width="339" height="147" src="https://github.com/user-attachments/assets/150efada-08ca-4c59-b832-ea0521505f82" /></br>
 
 > [!NOTE]
 Contrary to the above CAUTION, setting the shortcut this way doesn't inverse the value like using the switch.
