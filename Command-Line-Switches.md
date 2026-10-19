@@ -73,6 +73,7 @@ StartHidden|-hidden|`False`||Will force the splash screen & minimize to tray reg
 LegacyStackSorting|-lss|`False`|
 UseDarkMode|-dark|`False`||Enables Dark Mode, just forces `Theme=Dark`
 Theme|-theme|`Default`|`Default`, `Dark`|Hidden, same as `UseDarkMode`
+OverrideTheme|-ot|`False`||Required to use `UseDarkMode`/`Theme`. Otherwise the setting from Preferences will take precedence.
 DisableBackupManager|-dbm|||Disables Backup Manager, Mainly used for debugging, cannot be used in `ComicRack.ini`
 
 ### TextureManagerSettings
