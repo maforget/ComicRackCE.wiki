@@ -1,5 +1,3 @@
-# Dark Mode
-
 - [How to enable it?](#how-to-enable-it)
     - [ComicRack.ini](#comicrackini)
     - [Editing the Shortcut](#editing-the-shortcut)
