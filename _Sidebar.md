@@ -18,4 +18,6 @@
 * Plugin Development
   * [Creating a Plugin](../wiki/Creating-a-Plugin)
   * [Valid Hooks](../wiki/Valid-Hooks)
+  * [.NET Plugin](../wiki/.NET-plugin)
+
 * [Localization](../wiki/Localization)
