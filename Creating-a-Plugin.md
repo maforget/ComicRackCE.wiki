@@ -23,6 +23,9 @@ If you want to use an IDE to debug there is a [page in the wiki](https://web.arc
 
 Also to create forms like in ComicVine Scrapper (because Visual Studio doesn't do it anymore). I have been using an old build of SharpDevelop (that I build myself) that still supported IronPython.
 
-So I have been developing a new plugin from scratch [Amazon Scrapper](https://github.com/maforget/ComicRack_AmazonScrapper) and because of all the caveats, what I did was just create a .NET framework 4.5 winform project and just load my form from the script and do all the work in Visual Studio 2022. So I can create forms easily, debug without much problems.
+So I have been developing a new plugin from scratch [Amazon Scraper](https://github.com/maforget/ComicRack_AmazonScrapper) and because of all the caveats, what I did was just create a .NET framework 4.5 winform project and just load my form from the script and do all the work in Visual Studio 2022. So I can create forms easily, debug without much problems.
 
 Depending on the complexity just a straight python script can be enough, but for more complex projects I suggest going to the more modern route, since all the tools available today don't support IronPython anymore.
+
+> [!Note]
+> The above only applies to IronPython plugins. A new native [.NET plugin](../wiki/.NET-plugin) type has been introduced that lets you create plugins using C# directly and do not need to use the same method I did with AmazonScraper.
