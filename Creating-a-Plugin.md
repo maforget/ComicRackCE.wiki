@@ -11,7 +11,7 @@ Some function are listed in the above wiki page, but also an additional source o
 There seems to be also other Interface like [IBrowser](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Plugins/Automation/IBrowser.cs) (`ComicRack.Browser`), [IComicDisplay](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Engine/Display/IComicDisplay.cs) (`ComicRack.ComicDisplay`), [IOpenBooksManager](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Plugins/Automation/IOpenBooksManager.cs) (`ComicRack.OpenBooks`), the [MainWindow](https://github.com/maforget/ComicRackCE/blob/master/ComicRack/MainForm.cs) (`ComicRack.MainWindow`) & [IThemePlugin](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Plugins/Theme/IThemePlugin.cs) (`ComicRack.Theme`). **I haven't tested these, but based on the code they should all be available for scripts.**
 
 >[!NOTE]
-For theming plugins see the Dark Mode page [Dark Mode](../wiki/Dark-Mode). The `IThemePlugin` also implements `ITheme`, which contains the `ApplyTheme` function used for theming.
+For theming plugins see the Dark Mode](../wiki/Dark-Mode) page. The `IThemePlugin` also implements `ITheme`, which contains the `ApplyTheme` function used for theming.
 
 There is also the [ComicBook](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Engine/ComicBook.cs) & [ComicInfo](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Engine/ComicInfo.cs) class that contains more Properties than what is in the wiki and the samples, that you can use on a book object directly.
 
