@@ -4,6 +4,8 @@ I would start with the Samples located in the Script folder in the install locat
 
 You can also check the [ComicRack Guru](https://comicrack.baerentsen.space/Scripts/) page that has a guide for scripts and a whole lot more.
 
+Scripts usually go into the `%appdata%\cYo\ComicRack Community Edition\Scripts` directory (or `Data\Scripts\` if ran from portable mode).
+
 Some function are listed in the above wiki page, but also an additional source of functions you can use are directly in ComicRack. You can check the code for some more property and methods you can access. The functions is the Interface [IApplication](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Plugins/Automation/IApplication.cs) contains the commands that can be accessed by using `ComicRack.App`.
 
 There seems to be also other Interface like [IBrowser](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Plugins/Automation/IBrowser.cs) (`ComicRack.Browser`), [IComicDisplay](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Engine/Display/IComicDisplay.cs) (`ComicRack.ComicDisplay`), [IOpenBooksManager](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Plugins/Automation/IOpenBooksManager.cs) (`ComicRack.OpenBooks`), the [MainWindow](https://github.com/maforget/ComicRackCE/blob/master/ComicRack/MainForm.cs) (`ComicRack.MainWindow`) & [IThemePlugin](https://github.com/maforget/ComicRackCE/blob/master/ComicRack.Plugins/Theme/IThemePlugin.cs) (`ComicRack.Theme`). **I haven't tested these, but based on the code they should all be available for scripts.**
