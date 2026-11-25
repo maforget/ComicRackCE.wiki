@@ -27,7 +27,7 @@
 **Plugin Development**
   * [Creating a Plugin](../wiki/Creating-a-Plugin)
   * [Valid Hooks](../wiki/Valid-Hooks)
-  * [.NET Hooks](../wiki/.NET-plugin)
+  * [.NET Plugin](../wiki/.NET-plugin)
 
 **Localization**
   * [Localization](../wiki/Localization)
