@@ -12,6 +12,11 @@ You can now create new fields by combining existing ones using the functionality
 * Set a Virtual Tag and change the List Layouts to this new tag to modify the text below the thumbnail.
 * Functions to manipulate fields, such as extracting substring, replacing text, using regex, and conditional statements.
 
+
+## [.NET Plugin](../wiki/.NET-plugin)
+New plugin system that uses the same native framework/language that ComicRack itself uses. Making it easier to develop/debug plugins. Have access to the complete .NET Framework libraries built-in Windows without needing to install/provide them yourself. Doesn't impact old IronPython plugins, that will work as normal.
+
+
 ## [Backup Manager](../wiki/Backup-Manager)
 * See [Backup Manager wiki page](../wiki/Backup-Manager) for details
 
