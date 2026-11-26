@@ -18,7 +18,9 @@ New plugin system that uses the same native framework/language that ComicRack it
 
 
 ## [Backup Manager](../wiki/Backup-Manager)
-* See [Backup Manager wiki page](../wiki/Backup-Manager) for details
+Built-in Backup Manager to help backup your database/configs/plugins. Runs on Startup/Shutdown and can be configured with each elements you want to save, how many backup to keep. Also supports saving alternate configs at the same time or have each config have it's own separate backup.
+
+See [Backup Manager wiki page](../wiki/Backup-Manager) for details
 
 ## Open With
 ComicRack can now open some files in external programs. For instance, set 7-Zip to view archives or configure your favorite reader to override ComicRack's internal viewer, using it instead when double-clicking. (the internal viewer can still be accessed via the context menu).
