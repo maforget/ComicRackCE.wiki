@@ -1,5 +1,5 @@
 ## [Dark Mode](../wiki/Dark-Mode)
-* See [Dark Mode wiki page](../wiki/Backup-Manager) for details
+See [Dark Mode wiki page](../wiki/Dark-Mode) for details
 
 ## Support for new image & archive formats
 * Added support for HEIC/HEIF, AVIF & JpegXL images. Read support for Jpeg2000 file (It is a bit slow, so I would use it to convert to another format). 
