@@ -13,7 +13,7 @@
 <img width="784" height="342" src="https://github.com/user-attachments/assets/e04e6b27-53cf-4c24-bfe2-00ad72f0e430" /></br>
 
 > [!Note]
-> As of `v0.9.186` the setting as been moved to the Preferences dialog. If you already used dark mode via the ini/command line your setting will be migrated to the new Settings. They should no longer have any affect once the migration has been done. They can still be used but will require that you also enable `OverrideTheme` (command-line "-ot").
+> As of `v0.9.186` the setting as been moved to the Preferences dialog. If you already used dark mode via the ini/command line your setting will be migrated to the new Settings. They should no longer have any affect once the migration has been done. They can still be used but will require that you also enable `OverrideTheme` (command-line `-ot`).
 
 ---
 
